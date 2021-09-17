@@ -1,6 +1,6 @@
 # Project Introduction
 ***
-## [Vlog #1 Video](https://github.com/karleefidek/char-ENSE-Capstone/wiki/Vlogs)
+## [Vlog #1](https://github.com/karleefidek/char-ENSE-Capstone/wiki/Vlogs)
 ## Team Members & Envisioned Responsibilities
 - Tristan Brown-Hannibal
     - Data representation
