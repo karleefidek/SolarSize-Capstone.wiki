@@ -39,7 +39,5 @@ We have the means to interpret data that is openly available, and display it in 
 When we are done, the task of discovering charities, which to donate to, and volunteer with will be more intuitive so we think we need to provide a quick and easy way for users to find information about local charities.
 ## Who
 Our audience is Canadian charities and individuals who are interested in them. The interests of the individuals can be to donate, volunteer, or to learn about their local charities. Charities will have a means to get exposure and communicate with an audience. The opinions of both the charities and individuals matter, but at the end of the day the individuals opinions matter most as they will be the majority users. Our goal is to reach an audience across Canada and the people who are interested in this type of information would probably get their information from a website, or by word of mouth. 
-
-Online
-What
+## What
 Since we are working with a dataset from the government of Canada, we must work within the confines of the data provided, adapting our website to it. As we are working on a Canada-wide scope, our access to communication with charity groups is limited by volume. It would be difficult to communicate with the vast majority of them.  We envision learning a new technology that is better suited to developing a modern website. We will most likely be hosting this website on the web, so a budget of some sort will be required. Our time frame for this project is 8 months, with weekly meetings to do work, as well as regular meetings with Dr. Maciag and Dr. Yow.
