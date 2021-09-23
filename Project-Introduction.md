@@ -11,6 +11,7 @@
     - Documentation
     - GitHub/Wiki Management
     - Front-End Design
+    - Database Design
 - Kaden Goski
    - Data Processing/Management
    - Vlog Editor
