@@ -1,4 +1,4 @@
-# Project Introduction
+
 ***
 ## [Vlog #1](https://github.com/karleefidek/char-ENSE-Capstone/wiki/Vlogs)
 ## Team Members & Envisioned Responsibilities
