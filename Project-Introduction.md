@@ -11,7 +11,7 @@
     - Documentation
     - GitHub/Wiki Management
     - Front-End Design
-    - Database Design
+    - Meeting Minutes
 - Kaden Goski
    - Data Processing/Management
    - Vlog Editor
