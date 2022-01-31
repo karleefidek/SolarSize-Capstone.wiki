@@ -5,3 +5,9 @@
 
 ### [Vlog #2](https://www.youtube.com/watch?v=l39kQBDbjYQ)
 [![Vlog_video_link](https://img.youtube.com/vi/l39kQBDbjYQ/0.jpg)](https://www.youtube.com/watch?v=l39kQBDbjYQ)
+
+### [Vlog #3](https://www.youtube.com/watch?v=OXaExlkIzw8)
+[![Vlog_video_link](https://img.youtube.com/vi/OXaExlkIzw8/0.jpg)](https://www.youtube.com/watch?v=OXaExlkIzw8)
+
+### [Vlog #4](https://www.youtube.com/watch?v=oXmdjmmznls)
+[![Vlog_video_link](https://img.youtube.com/vi/oXmdjmmznls/0.jpg)](https://www.youtube.com/watch?v=oXmdjmmznls)
